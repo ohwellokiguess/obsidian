@@ -5,7 +5,7 @@ tags:
 parent: "[[CLUSTERS/Спринт 2-cluster|Спринт 2-cluster]]"
 generation: 2
 ---
-[[Класс]]
+[[Class]]
 ## Описание структуры
 ~~~C++
 struct Person {

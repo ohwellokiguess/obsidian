@@ -6,7 +6,7 @@ node_size: "2"
 parent: "[[CLUSTERS/Спринт 2-cluster|Спринт 2-cluster]]"
 generation: 1
 ---
- [[struct]], [[Конструктор]]
+ [[struct]], [[Constructor]]
 
 ### Описание класса
 ```C++

@@ -1,7 +1,7 @@
 ---
 tags:
   - Спринт-2-cluster
-parent: "[[CLUSTERS/Спринт 2-cluster/Класс|Класс]]"
+parent: "[[CLUSTERS/Спринт 2-cluster/Class|Class]]"
 generation: 2
 ---
 Методы класса, в отличие от обычных функций:
