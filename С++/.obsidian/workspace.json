@@ -1,0 +1,473 @@
+{
+  "main": {
+    "id": "65692e323690676c",
+    "type": "split",
+    "children": [
+      {
+        "id": "7fe615093c25b00f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c388f5d573b8636",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Спринт 1-cluster"
+            }
+          },
+          {
+            "id": "fd0f4122f294bd51",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Спринт 1-cluster"
+            }
+          },
+          {
+            "id": "f5e6de3d66600878",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Спринт 1-cluster"
+            }
+          },
+          {
+            "id": "de82674c386daf18",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/string.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "string"
+            }
+          },
+          {
+            "id": "aadea35b9e155822",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/int.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "int"
+            }
+          },
+          {
+            "id": "916e49de02b5328b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/switch case.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "switch case"
+            }
+          },
+          {
+            "id": "b8c64d09af038777",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/enum class.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "enum class"
+            }
+          },
+          {
+            "id": "62eda06454bf502c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/ternary operator.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ternary operator"
+            }
+          },
+          {
+            "id": "d4aca2a1d0be6115",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/streams.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "streams"
+            }
+          },
+          {
+            "id": "ddb7dbf17bd80672",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/variable lifetime.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "variable lifetime"
+            }
+          },
+          {
+            "id": "e7280baf068b7bed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/string.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "string"
+            }
+          },
+          {
+            "id": "99a8ee568d005026",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/string.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "string"
+            }
+          },
+          {
+            "id": "876d83fdd4678214",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/getline.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "getline"
+            }
+          },
+          {
+            "id": "b57bc595521a2e59",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/cctype.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cctype"
+            }
+          },
+          {
+            "id": "cf5f682403df97a2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/int.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "int"
+            }
+          },
+          {
+            "id": "b8d5e86f6dd8487d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/functions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "functions"
+            }
+          },
+          {
+            "id": "54dc8bffa6d090a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/functions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "functions"
+            }
+          },
+          {
+            "id": "9c7f46f2b212c835",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/reference.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "reference"
+            }
+          },
+          {
+            "id": "19d174d3f036c787",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLUSTERS/Спринт 1-cluster/getline.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "getline"
+            }
+          }
+        ],
+        "currentTab": 18
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "86aebbb9f1a08676",
+    "type": "split",
+    "children": [
+      {
+        "id": "e9e7c339d55188f7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c89b4f46d1f4be60",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e7453dd2da52608d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1fd3f0d3336026f2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 283.5
+  },
+  "right": {
+    "id": "c72075f10841f8a7",
+    "type": "split",
+    "children": [
+      {
+        "id": "68912cc05b243027",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7404c8b6ae9fef8f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Перегрузка операций.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Перегрузка операций"
+            }
+          },
+          {
+            "id": "e1b172e87a7d3445",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "pair.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from pair"
+            }
+          },
+          {
+            "id": "e3a990b5da23dc43",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e9a4857c9697ac72",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "smart-vault-visualizer:Open smart connections visualizer": false,
+      "cluster:Create new cluster": false
+    }
+  },
+  "active": "19d174d3f036c787",
+  "lastOpenFiles": [
+    "CLUSTERS/Спринт 2-cluster.md",
+    "CLUSTERS/Спринт 2-cluster/struct.md",
+    "CLUSTERS/Спринт 2-cluster/Класс.md",
+    "CLUSTERS/Спринт 4-cluster/associative containers/Qt/QMap.md",
+    "CLUSTERS/Спринт 4-cluster/associative containers/Qt/QList.md",
+    "CLUSTERS/Спринт 4-cluster/associative containers/Qt.md",
+    "CLUSTERS/Спринт 2-cluster/Класс/Конструктор.md",
+    "Pasted image 20261202194045.png",
+    "CLUSTERS/Спринт 1-cluster/functions.md",
+    "CLUSTERS/Спринт 1-cluster/reference.md",
+    "CLUSTERS/Спринт 1-cluster/for.md",
+    "CLUSTERS/Спринт 1-cluster/project files.md",
+    "CLUSTERS/Спринт 1-cluster/getline.md",
+    "Pasted image 20261130222811.png",
+    "CLUSTERS/Спринт 1-cluster/vector.md",
+    "CLUSTERS/Спринт 1-cluster/cassert.md",
+    "CLUSTERS/Спринт 1-cluster/ternary operator.md",
+    "CLUSTERS/Спринт 1-cluster/cctype.md",
+    "CLUSTERS/Спринт 1-cluster/is alpha digit.md",
+    "CLUSTERS/Спринт 1-cluster/int.md",
+    "CLUSTERS/Спринт 1-cluster/if else.md",
+    "CLUSTERS/Спринт 1-cluster/enum class.md",
+    "CLUSTERS/Спринт 1-cluster.md",
+    "CLUSTERS/Спринт 1-cluster/string.md",
+    "CLUSTERS/Спринт 4-cluster/associative containers/map.md",
+    "CLUSTERS/Спринт 4-cluster/associative containers/map as a counter.md",
+    "CLUSTERS/Спринт 1-cluster/variable lifetime.md",
+    "CLUSTERS/Спринт 1-cluster/streams.md",
+    "Pasted image 20260223183657.png",
+    "CLUSTERS/Спринт 6-cluster/file systems",
+    "CLUSTERS/Спринт 6-cluster/profiling",
+    "CLUSTERS/Спринт 6-cluster",
+    "Pasted image 20260406185935.png",
+    "CLUSTERS/Спринт 5-cluster",
+    "CLUSTERS/Спринт 4-cluster/containers",
+    "CLUSTERS/Спринт 4-cluster/associative containers/Qt",
+    "CLUSTERS/Python-cluster",
+    "CLUSTERS/SQL-cluster",
+    "CLUSTERS/Спринт 4-cluster/associative containers",
+    "CLUSTERS/Спринт 1-cluster/vector",
+    "Untitled.canvas"
+  ]
+}
