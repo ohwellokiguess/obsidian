@@ -2,6 +2,7 @@
   "custom-node-size",
   "smart-vault-visualizer",
   "cluster",
-  "code-styler",
-  "persistent-graph"
+  "persistent-graph",
+  "vscode-syntax-enhancer",
+  "code-styler"
 ]

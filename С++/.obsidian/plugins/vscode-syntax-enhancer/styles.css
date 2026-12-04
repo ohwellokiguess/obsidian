@@ -1,0 +1,26 @@
+.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-0 {color:#d0996a !important;-webkit-text-fill-color:#d0996a !important;}
+.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-1 {color:#c586c0 !important;-webkit-text-fill-color:#c586c0 !important;}
+.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-2 {color:#579ed3 !important;-webkit-text-fill-color:#579ed3 !important;}
+.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-delimiter {color:#579ed3 !important;-webkit-text-fill-color:#579ed3 !important;}
+.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-header {color:#cd907a !important;-webkit-text-fill-color:#cd907a !important;}
+
+body.theme-dark .markdown-source-view.mod-cm6
+.cm-editor .cm-content .cm-line .vse-header,
+body.theme-dark .markdown-source-view.mod-cm6
+.cm-editor .cm-content .cm-line .vse-header span {
+    color: #cd907a !important;
+    -webkit-text-fill-color: #cd907a !important;
+}
+
+body.theme-dark .markdown-source-view.mod-cm6
+.cm-editor .cm-content .cm-line .vse-delimiter,
+body.theme-dark .markdown-source-view.mod-cm6
+.cm-editor .cm-content .cm-line .vse-delimiter span {
+    color: #579ed3 !important;
+    -webkit-text-fill-color: #579ed3 !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-line .vse-scope {
+    color: #579ed3 !important;
+    -webkit-text-fill-color: #579ed3 !important;
+}

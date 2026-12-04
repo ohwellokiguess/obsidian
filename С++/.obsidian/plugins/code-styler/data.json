@@ -93,8 +93,8 @@
           },
           "inline": {
             "backgroundColour": "--code-background",
-            "textColour": "#05008C",
-            "activeTextColour": "#B40000",
+            "textColour": "--code-normal",
+            "activeTextColour": "--code-normal",
             "titleTextColour": "--code-comment"
           },
           "advanced": {
@@ -136,8 +136,8 @@
           },
           "inline": {
             "backgroundColour": "--code-background",
-            "textColour": "#05008C",
-            "activeTextColour": "#B40000",
+            "textColour": "--code-normal",
+            "activeTextColour": "--code-normal",
             "titleTextColour": "--code-comment"
           },
           "advanced": {
@@ -294,7 +294,7 @@
         }
       }
     },
-    "my": {
+    "juan": {
       "settings": {
         "codeblock": {
           "lineNumbers": true,
@@ -355,7 +355,7 @@
       "colours": {
         "light": {
           "codeblock": {
-            "backgroundColour": "#58646BDB",
+            "backgroundColour": "--code-background",
             "textColour": "--code-normal"
           },
           "gutter": {
@@ -398,7 +398,7 @@
         },
         "dark": {
           "codeblock": {
-            "backgroundColour": "#58646BDB",
+            "backgroundColour": "--code-background",
             "textColour": "--code-normal"
           },
           "gutter": {
@@ -440,20 +440,167 @@
           }
         }
       }
+    },
+    "VS Code Screenshot": {
+      "settings": {
+        "codeblock": {
+          "lineNumbers": true,
+          "unwrapLines": true,
+          "wrapLinesActive": false,
+          "curvature": 0
+        },
+        "gutter": {
+          "highlight": true,
+          "activeLine": true
+        },
+        "header": {
+          "title": {
+            "textFont": "",
+            "textBold": false,
+            "textItalic": true
+          },
+          "languageTag": {
+            "display": "none",
+            "textFont": "",
+            "textBold": true,
+            "textItalic": false
+          },
+          "languageIcon": {
+            "display": "none",
+            "displayColour": true
+          },
+          "externalReference": {
+            "displayRepository": true,
+            "displayVersion": true,
+            "displayTimestamp": true
+          },
+          "fontSize": 14,
+          "foldPlaceholder": ""
+        },
+        "highlights": {
+          "activeCodeblockLine": true,
+          "activeEditorLine": false
+        },
+        "inline": {
+          "syntaxHighlight": true,
+          "style": true,
+          "fontWeight": 4,
+          "curvature": 6,
+          "paddingVertical": 5,
+          "paddingHorizontal": 5,
+          "marginHorizontal": 0,
+          "titleFontWeight": 8
+        },
+        "advanced": {
+          "gradientHighlights": false,
+          "gradientHighlightsColourStop": "70%",
+          "languageBorderColour": false,
+          "languageBorderWidth": 5,
+          "iconSize": 28
+        }
+      },
+      "colours": {
+        "light": {
+          "codeblock": {
+            "backgroundColour": "--code-background",
+            "textColour": "--code-normal"
+          },
+          "gutter": {
+            "backgroundColour": "--code-background",
+            "textColour": "--text-faint",
+            "activeTextColour": "--text-muted"
+          },
+          "header": {
+            "backgroundColour": "--code-background",
+            "title": {
+              "textColour": "--code-comment"
+            },
+            "languageTag": {
+              "backgroundColour": "--code-background",
+              "textColour": "--code-comment"
+            },
+            "externalReference": {
+              "displayRepositoryColour": "#00FFFF",
+              "displayVersionColour": "#FF00FF",
+              "displayTimestampColour": "#808080"
+            },
+            "lineColour": "--color-base-30"
+          },
+          "highlights": {
+            "activeCodeblockLineColour": "--color-base-30",
+            "activeEditorLineColour": "--color-base-20",
+            "defaultColour": "--text-highlight-bg",
+            "alternativeHighlights": {}
+          },
+          "inline": {
+            "backgroundColour": "--code-background",
+            "textColour": "--code-normal",
+            "activeTextColour": "--code-normal",
+            "titleTextColour": "--code-comment"
+          },
+          "advanced": {
+            "buttonColour": "#BD1818",
+            "buttonActiveColour": "--text-normal"
+          }
+        },
+        "dark": {
+          "codeblock": {
+            "backgroundColour": "#1B1B1E",
+            "textColour": "#D6D6D6"
+          },
+          "gutter": {
+            "backgroundColour": "#1B1B1E",
+            "textColour": "#495161",
+            "activeTextColour": "#D6D6D6"
+          },
+          "header": {
+            "backgroundColour": "#1B1B1E",
+            "title": {
+              "textColour": "#D6D6D6"
+            },
+            "languageTag": {
+              "backgroundColour": "#252526",
+              "textColour": "#579ED3"
+            },
+            "externalReference": {
+              "displayRepositoryColour": "#00FFFF",
+              "displayVersionColour": "#FF00FF",
+              "displayTimestampColour": "#808080"
+            },
+            "lineColour": "#333333"
+          },
+          "highlights": {
+            "activeCodeblockLineColour": "#2C313B",
+            "activeEditorLineColour": "--color-base-20",
+            "defaultColour": "--text-highlight-bg",
+            "alternativeHighlights": {}
+          },
+          "inline": {
+            "backgroundColour": "#1B1B1E",
+            "textColour": "#D6D6D6",
+            "activeTextColour": "#D6D6D6",
+            "titleTextColour": "#579ED3"
+          },
+          "advanced": {
+            "buttonColour": "#495161",
+            "buttonActiveColour": "#D6D6D6"
+          }
+        }
+      }
     }
   },
-  "selectedTheme": "Default",
+  "selectedTheme": "VS Code Screenshot",
   "currentTheme": {
     "settings": {
       "codeblock": {
         "lineNumbers": true,
         "unwrapLines": true,
         "wrapLinesActive": false,
-        "curvature": 4
+        "curvature": 0
       },
       "gutter": {
         "highlight": true,
-        "activeLine": false
+        "activeLine": true
       },
       "header": {
         "title": {
@@ -480,7 +627,7 @@
         "foldPlaceholder": ""
       },
       "highlights": {
-        "activeCodeblockLine": false,
+        "activeCodeblockLine": true,
         "activeEditorLine": false
       },
       "inline": {
@@ -536,56 +683,56 @@
         },
         "inline": {
           "backgroundColour": "--code-background",
-          "textColour": "#05008C",
-          "activeTextColour": "#B40000",
+          "textColour": "--code-normal",
+          "activeTextColour": "--code-normal",
           "titleTextColour": "--code-comment"
         },
         "advanced": {
-          "buttonColour": "--text-muted",
+          "buttonColour": "#BD1818",
           "buttonActiveColour": "--text-normal"
         }
       },
       "dark": {
         "codeblock": {
-          "backgroundColour": "--code-background",
-          "textColour": "--code-normal"
+          "backgroundColour": "#1B1B1E",
+          "textColour": "#D6D6D6"
         },
         "gutter": {
-          "backgroundColour": "--code-background",
-          "textColour": "--text-faint",
-          "activeTextColour": "--text-muted"
+          "backgroundColour": "#1B1B1E",
+          "textColour": "#495161",
+          "activeTextColour": "#D6D6D6"
         },
         "header": {
-          "backgroundColour": "--code-background",
+          "backgroundColour": "#1B1B1E",
           "title": {
-            "textColour": "--code-comment"
+            "textColour": "#D6D6D6"
           },
           "languageTag": {
-            "backgroundColour": "--code-background",
-            "textColour": "--code-comment"
+            "backgroundColour": "#252526",
+            "textColour": "#579ED3"
           },
           "externalReference": {
             "displayRepositoryColour": "#00FFFF",
             "displayVersionColour": "#FF00FF",
             "displayTimestampColour": "#808080"
           },
-          "lineColour": "--color-base-30"
+          "lineColour": "#333333"
         },
         "highlights": {
-          "activeCodeblockLineColour": "--color-base-30",
+          "activeCodeblockLineColour": "#2C313B",
           "activeEditorLineColour": "--color-base-20",
           "defaultColour": "--text-highlight-bg",
           "alternativeHighlights": {}
         },
         "inline": {
-          "backgroundColour": "--code-background",
-          "textColour": "#05008C",
-          "activeTextColour": "#B40000",
-          "titleTextColour": "--code-comment"
+          "backgroundColour": "#1B1B1E",
+          "textColour": "#D6D6D6",
+          "activeTextColour": "#D6D6D6",
+          "titleTextColour": "#579ED3"
         },
         "advanced": {
-          "buttonColour": "--text-muted",
-          "buttonActiveColour": "--text-normal"
+          "buttonColour": "#495161",
+          "buttonActiveColour": "#D6D6D6"
         }
       }
     }

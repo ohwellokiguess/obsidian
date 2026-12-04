@@ -23,113 +23,6 @@ class Time {
 - `private:` — приватный, или закрытый, уровень доступа. К приватным членам класса нельзя обратиться из кода за пределами класса. В классах этот уровень доступа установлен по умолчанию.
 - `protected:` — защищённый уровень доступа. 
 
-### Метод класса
-```C++
-class SomeClass {
-public:
-	int GetData() {
-		return data_; 
-	}
-	
-private:
-	int data_ = 42;
-};
-```
-
-```c
-class Time {
-// Делаем методы класса Time публичными.
-public:
-    // Возвращает количество часов.
-    int GetHours() {
-        return hours_;
-    }
-
-    // Возвращает количество минут.
-    int GetMinutes() {
-        return minutes_;
-    }
-
-    // Возвращает количество секунд.
-    int GetSeconds() {
-        return seconds_;
-    }
-
-    // Устанавливает время. 
-    // Возвращаем false в случае некорректного значения.
-    bool Set(int hours, int minutes, int seconds) {
-        // Проверка корректности. 
-        // В условии используем параметры метода.
-        if (hours < 0 || hours >= 24 || minutes < 0 ||
-            minutes >= 60 || seconds < 0 || seconds >= 60) {
-            return false;
-        }
-
-        // Внутри метода класса можно обращаться к членам класса по их имени.
-        hours_ = hours;
-        minutes_ = minutes;
-        seconds_ = seconds;
-       
-        return true;
-    }
-    
-    std::string GetAsString() {
-	    // Можно было использовать hours_ вместо GetHours() и так далее,
-	    // но если есть метод, почему бы не использовать его.
-	    std::string repr = std::to_string(GetHours()) + ":"s
-						 + std::to_string(GetMinutes()) + ":"s
-						 + std::to_string(GetSeconds());
-	    return repr;
-	}
-
-private:
-    int hours_ = 0;
-    int minutes_ = 0;
-    int seconds_ = 0;
-};
-```
-
-В вызове методов внутри и снаружи класса есть различия:
-
-- Снаружи класса нужно указывать объект и точку, чтобы вызвать метод (`t.` в примере).
-- При вызове метода A из метода B объект указывать не нужно — метод A будет вызван у того же объекта, что и B (в примере в методе `GetAsString` вызываются методы `GetHours`, `GetMinutes`, `GetSeconds`).
-
-```c
-class Time {
-public:
-    // ...
-
-    bool Set(int hours, int minutes, int seconds) {
-        if (hours < 0 || hours >= 24 || minutes < 0
-            || minutes >= 60 || seconds < 0 || seconds >= 60) {
-            return false;
-        }
-
-        // Вызываем приватный метод.
-        SetUnchecked(hours, minutes, seconds);
-        return true;
-    }
-
-    void SetMidnight() {
-        SetUnchecked(0, 0, 0);
-    }
-
-private:
-    // Приватный метод. Устанавливает время, не проверяя аргументы.
-    void SetUnchecked(int hours, int minutes, int seconds) {
-        seconds_ = (hours * 60 + minutes) * 60 + seconds;
-        return ;
-    }
-
-private:
-    int seconds_ = 0;
-};
-```
-
-Метод может вызвать другой метод (даже если вызываемый описан ниже). Объявление в этом случае не требуется. Это относится ко всем методам одного класса: они могут свободно использовать друг друга.
-
-
-
 ### Класс внутри файлов
 #### .h
 ```c
@@ -205,6 +98,8 @@ int main() {
 
 Методы класса в этом смысле отличаются — они автоматически становятся inline-функцией, если вы дали определение внутри класса. Писать слово `inline` для этого не нужно
 ```c
+
+.h
 #pragma once
 
 class TV {
