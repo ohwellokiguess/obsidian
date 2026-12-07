@@ -1,0 +1,11 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "",
+  "enabledCssSnippets": [
+    "vscode-code-colors",
+    "vscode-code-styler",
+    "theme-v1.2"
+  ],
+  "accentColor": "#68365e",
+  "showRibbon": true
+}

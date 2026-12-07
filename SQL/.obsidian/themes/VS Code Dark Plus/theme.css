@@ -1,0 +1,111 @@
+/* VS Code Dark+ inspired theme for Obsidian */
+.theme-dark {
+  color-scheme: dark;
+  --background-primary: #1e1e1e;
+  --background-primary-alt: #252526;
+  --background-secondary: #252526;
+  --background-secondary-alt: #333333;
+  --background-modifier-hover: #2a2d2e;
+  --background-modifier-active-hover: #37373d;
+  --background-modifier-border: #3c3c3c;
+  --background-modifier-border-hover: #505050;
+  --background-modifier-border-focus: #007fd4;
+  --background-modifier-form-field: #3c3c3c;
+  --text-normal: #d4d4d4;
+  --text-muted: #a0a0a0;
+  --text-faint: #858585;
+  --text-accent: #3794ff;
+  --text-accent-hover: #75beff;
+  --text-on-accent: #ffffff;
+  --interactive-normal: #3c3c3c;
+  --interactive-hover: #505050;
+  --interactive-accent: #007acc;
+  --interactive-accent-hover: #168ad5;
+  --color-accent: #007acc;
+  --text-selection: #264f78;
+  --nav-item-color: #cccccc;
+  --nav-item-color-active: #ffffff;
+  --nav-item-background-active: #37373d;
+  --nav-item-background-hover: #2a2d2e;
+  --tab-background-active: #1e1e1e;
+  --tab-container-background: #252526;
+  --tab-text-color: #969696;
+  --tab-text-color-active: #ffffff;
+  --titlebar-background: #333333;
+  --titlebar-background-focused: #333333;
+  --titlebar-text-color-focused: #cccccc;
+  --ribbon-background: #333333;
+  --ribbon-background-collapsed: #333333;
+  --divider-color: #333333;
+  --divider-width: 1px;
+  --status-bar-background: #007acc;
+  --status-bar-text-color: #ffffff;
+  --status-bar-border-width: 0px;
+  --status-bar-radius: 0px;
+  --h1-color: #569cd6;
+  --h2-color: #569cd6;
+  --h3-color: #4ec9b0;
+  --h4-color: #4ec9b0;
+  --h5-color: #dcdcaa;
+  --h6-color: #dcdcaa;
+  --bold-color: #d4d4d4;
+  --italic-color: #ce9178;
+  --link-color: #3794ff;
+  --link-external-color: #3794ff;
+  --blockquote-border-color: #007acc;
+  --tag-color: #9cdcfe;
+  --tag-background: #264f78;
+  --code-background: #181818;
+  --code-normal: #d4d4d4;
+  --code-comment: #6a9955;
+  --code-function: #dcdcaa;
+  --code-keyword: #569cd6;
+  --code-string: #ce9178;
+  --code-value: #b5cea8;
+  --code-operator: #d4d4d4;
+  --code-property: #9cdcfe;
+  --code-punctuation: #d4d4d4;
+  --code-important: #c586c0;
+  --code-tag: #569cd6;
+  --font-monospace: Consolas, 'Cascadia Code', 'Courier New', monospace;
+  --radius-s: 3px;
+  --radius-m: 4px;
+  --radius-l: 6px;
+}
+.theme-dark .status-bar { background: #007acc; color: #fff; }
+.theme-dark .status-bar-item { color: #fff; }
+.theme-dark .workspace-tab-header.is-active { box-shadow: inset 0 1px #007acc; }
+.theme-dark .markdown-rendered pre { border: 1px solid #333; border-radius: 4px; }
+/* Reading view: Prism tokens */
+.theme-dark .markdown-rendered .token.comment,
+.theme-dark .markdown-rendered .token.prolog { color: #6a9955; }
+.theme-dark .markdown-rendered .token.keyword { color: #569cd6; }
+.theme-dark .markdown-rendered .token.control-flow { color: #c586c0; }
+.theme-dark .markdown-rendered .token.class-name,
+.theme-dark .markdown-rendered .token.namespace,
+.theme-dark .markdown-rendered .token.builtin { color: #4ec9b0; }
+.theme-dark .markdown-rendered .token.function { color: #dcdcaa; }
+.theme-dark .markdown-rendered .token.string,
+.theme-dark .markdown-rendered .token.char { color: #ce9178; }
+.theme-dark .markdown-rendered .token.number { color: #b5cea8; }
+.theme-dark .markdown-rendered .token.boolean { color: #569cd6; }
+.theme-dark .markdown-rendered .token.variable,
+.theme-dark .markdown-rendered .token.property { color: #9cdcfe; }
+.theme-dark .markdown-rendered .token.directive,
+.theme-dark .markdown-rendered .token.macro { color: #c586c0; }
+.theme-dark .markdown-rendered .token.operator,
+.theme-dark .markdown-rendered .token.punctuation { color: #d4d4d4; }
+/* Editor: CodeMirror tokens, where exposed by the language parser */
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-keyword { color: #569cd6; }
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-type,
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-builtin { color: #4ec9b0; }
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-def,
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-function { color: #dcdcaa; }
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-variable,
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-variable-2,
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-property { color: #9cdcfe; }
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-string,
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-string-2 { color: #ce9178; }
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-number { color: #b5cea8; }
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-comment { color: #6a9955; }
+.theme-dark .cm-s-obsidian .HyperMD-codeblock .cm-operator { color: #d4d4d4; }
