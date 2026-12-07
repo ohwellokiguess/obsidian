@@ -1,7 +1,7 @@
 ---
 tags:
   - Спринт-1-cluster
-parent: "[[CLUSTERS/Спринт 1-cluster|Спринт 1-cluster]]"
+parent: "[[CLUSTERS/Спринт 1-cluster/libraries/iostream|iostream]]"
 generation: 1
 ---
 std::getline(std::cin, string) - читает символы до конца строки

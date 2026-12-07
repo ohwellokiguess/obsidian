@@ -1,9 +1,10 @@
 ---
 tags:
   - Спринт-1-cluster
-parent: "[[CLUSTERS/Спринт 1-cluster|Спринт 1-cluster]]"
+parent: "[[CLUSTERS/Спринт 1-cluster/libraries|libraries]]"
 generation: 1
 ---
+## assert
 ```c
 #include <cassert>
 #include <iostream>

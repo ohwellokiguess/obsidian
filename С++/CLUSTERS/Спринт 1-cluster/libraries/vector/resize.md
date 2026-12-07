@@ -1,7 +1,7 @@
 ---
 tags:
   - Спринт-1-cluster
-parent: "[[CLUSTERS/Спринт 1-cluster/vector|vector]]"
+parent: "[[CLUSTERS/Спринт 1-cluster/libraries/vector|vector]]"
 generation: 2
 ---
 Redefines size of the vector.

@@ -1,8 +1,8 @@
 ---
 tags:
   - Спринт-1-cluster
-parent: "[[CLUSTERS/Спринт 1-cluster|Спринт 1-cluster]]"
-generation: 1
+parent: "[[CLUSTERS/Спринт 1-cluster/libraries|libraries]]"
+generation: 2
 ---
 ### tolower toupper
  возвращает **int**, поэтому надо приводить обратно в **char** 
