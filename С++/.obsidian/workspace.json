@@ -8,118 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "9c7f46f2b212c835",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 2-cluster/Класс.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Класс"
-            }
-          },
-          {
-            "id": "f7a5b7294a0e1842",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 2-cluster/Class/Methods.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Methods"
-            }
-          },
-          {
-            "id": "bc14889b8c3247b9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 2-cluster/Class/Methods/static.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "static"
-            }
-          },
-          {
-            "id": "f413a47b2ece942f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 1-cluster/libraries/cassert.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "cassert"
-            }
-          },
-          {
-            "id": "6eaf37650c31eab6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 1-cluster/reference.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "reference"
-            }
-          },
-          {
-            "id": "86fe4bbf60eb45a7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 1-cluster/libraries.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "libraries"
-            }
-          },
-          {
-            "id": "7d841da58ab476c5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 1-cluster/streams.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "streams"
-            }
-          },
-          {
-            "id": "2fbd1c8ccf6f0478",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 1-cluster/libraries/iostream.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "iostream"
-            }
-          },
-          {
             "id": "1b2c0b8358e85a25",
             "type": "leaf",
             "state": {
@@ -132,37 +20,8 @@
               "icon": "lucide-file",
               "title": "reference"
             }
-          },
-          {
-            "id": "473f25aa4a5d31a7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 1-cluster/for.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "for"
-            }
-          },
-          {
-            "id": "5d2eb29e371e46b4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLUSTERS/Спринт 1-cluster/libraries/string.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "string"
-            }
           }
-        ],
-        "currentTab": 8
+        ]
       }
     ],
     "direction": "vertical"
@@ -316,17 +175,21 @@
   },
   "active": "1b2c0b8358e85a25",
   "lastOpenFiles": [
+    "CLUSTERS/Спринт 1-cluster/libraries/iostream.md",
+    "CLUSTERS/Спринт 1-cluster/streams.md",
+    "CLUSTERS/Спринт 1-cluster/libraries.md",
+    "CLUSTERS/Спринт 1-cluster/reference.md",
+    "CLUSTERS/Спринт 1-cluster/libraries/cassert.md",
+    "CLUSTERS/Спринт 2-cluster/Class/Methods/static.md",
+    "CLUSTERS/Спринт 2-cluster/Class/Methods.md",
     "CLUSTERS/Спринт 2-cluster/struct.md",
     "CLUSTERS/Спринт 2-cluster/Class/Methods/const.md",
-    "CLUSTERS/Спринт 2-cluster/Class/Methods/static.md",
-    "CLUSTERS/Спринт 1-cluster/streams.md",
     "CLUSTERS/Спринт 1-cluster/switch case.md",
     "CLUSTERS/Спринт 1-cluster/variable lifetime.md",
     "CLUSTERS/Спринт 1-cluster/if else.md",
     "CLUSTERS/Спринт 1-cluster/ternary operator.md",
     "CLUSTERS/Спринт 3-cluster/Перегрузка операций/iostream.md",
     "CLUSTERS/Спринт 1-cluster/project files.md",
-    "CLUSTERS/Спринт 1-cluster/reference.md",
     "CLUSTERS/Спринт 1-cluster/libraries/iostream/d.md",
     "CLUSTERS/Спринт 3-cluster/Перегрузка операций/tie.md",
     "CLUSTERS/Спринт 3-cluster/Перегрузка операций/pair.md",
@@ -334,16 +197,12 @@
     "CLUSTERS/Спринт 3-cluster/Перегрузка операций/=.md",
     "CLUSTERS/Спринт 3-cluster/Перегрузка операций/+, -, ++, --.md",
     "CLUSTERS/Спринт 1-cluster/libraries/cstdlib.md",
-    "CLUSTERS/Спринт 1-cluster/libraries/iostream.md",
     "CLUSTERS/Спринт 1-cluster/libraries/iostream",
-    "CLUSTERS/Спринт 1-cluster/libraries/cassert.md",
     "CLUSTERS/Спринт 1-cluster/libraries/cctype.md",
-    "CLUSTERS/Спринт 1-cluster/libraries.md",
     "CLUSTERS/Спринт 1-cluster/libraries",
     "CLUSTERS/Спринт 1-cluster/cctype.md",
     "CLUSTERS/Спринт 1-cluster/libraries/vector/resize.md",
     "CLUSTERS/Спринт 1-cluster/vector.md",
-    "CLUSTERS/Спринт 1-cluster/static_cast.md",
     "Pasted image 20261130222811.png",
     "Pasted image 20260406185935.png",
     "Pasted image 20260223183657.png",

@@ -3,7 +3,7 @@ const {ViewPlugin, Decoration} = require('@codemirror/view');
 const {RangeSetBuilder} = require('@codemirror/state');
 const marks = {};
 
-for (const c of ['0','1','2','delimiter','header','scope'])
+for (const c of ['0','1','2','delimiter','header','scope', 'access'])
   marks[c] = Decoration.mark({class:'vse-'+c});
   
 function scan(s, emit) {
@@ -52,6 +52,15 @@ function scan(s, emit) {
     i += 2;
     continue;
   }
+  if (i === 0 || !/[\w$]/.test(s[i - 1])) {
+    const m = /^(public|private|protected)\b/.exec(s.slice(i));
+
+    if (m) {
+        emit(i, i + m[0].length, 'access');
+        i += m[0].length;
+        continue;
+    }
+}
   
   if ('([{'.includes(c)){emit(i,i+1,String(stack.length%3));stack.push(c);
   
@@ -59,6 +68,31 @@ function scan(s, emit) {
   i++;
  }
 }
-function blocks(doc,emit){let fence=null,start=0;for(let n=1;n<=doc.lines;n++){const l=doc.line(n);if(!fence){const m=/^ {0,3}(`{3,}|~{3,})\s*([^\s`~]*)/.exec(l.text);if(m){fence={char:m[1][0],len:m[1].length,cpp:/^(cpp|c\+\+|cxx|cc|hpp|c)$/i.test(m[2])};start=l.to+1;}}else{const m=/^ {0,3}(`{3,}|~{3,})\s*$/.exec(l.text);if(m&&m[1][0]===fence.char&&m[1].length>=fence.len){if(fence.cpp&&start<=l.from)scan(doc.sliceString(start,l.from),(a,b,c)=>emit(start+a,start+b,c));fence=null;}}}if(fence&&fence.cpp&&start<=doc.length)scan(doc.sliceString(start),(a,b,c)=>emit(start+a,start+b,c));}
-function decorations(view){const b=new RangeSetBuilder();blocks(view.state.doc,(a,z,c)=>b.add(a,z,marks[c]));return b.finish();}
-module.exports=class extends Plugin{onload(){this.registerEditorExtension(ViewPlugin.fromClass(class{constructor(v){this.decorations=decorations(v);}update(u){if(u.docChanged)this.decorations=decorations(u.view);}}, {decorations:v=>v.decorations}));}};
+function blocks(doc,emit){
+  let fence=null,start=0;
+  for(let n=1;n<=doc.lines;n++){
+    const l=doc.line(n);
+    if(!fence){
+      const m=/^ {0,3}(`{3,}|~{3,})\s*([^\s`~]*)/.exec(l.text);
+      if(m){
+        fence={char:m[1][0],len:m[1].length,cpp:/^(cpp|c\+\+|cxx|cc|hpp|c)$/i.test(m[2])};
+        start=l.to+1;}
+      }else{
+        const m=/^ {0,3}(`{3,}|~{3,})\s*$/.exec(l.text);
+        if(m&&m[1][0]===fence.char&&m[1].length>=fence.len){
+          if(fence.cpp&&start<=l.from)scan(doc.sliceString(start,l.from),(a,b,c)=>emit(start+a,start+b,c));
+          fence=null;
+          }
+        }
+      }
+      if(fence&&fence.cpp&&start<=doc.length)scan(doc.sliceString(start),(a,b,c)=>emit(start+a,start+b,c));
+    }
+function decorations(view){
+  const b=new RangeSetBuilder();
+  blocks(view.state.doc,(a,z,c)=>b.add(a,z,marks[c]));
+  return b.finish();
+}
+module.exports=class extends Plugin{onload(){
+  this.registerEditorExtension(ViewPlugin.fromClass(class{constructor(v){this.decorations=decorations(v);}
+  update(u){if(u.docChanged)this.decorations=decorations(u.view);}}, 
+  {decorations:v=>v.decorations}));}};
