@@ -10,6 +10,12 @@ generation: 2
  сигнатура
  ```c
  int tolower(int ch);
+ 
+ char a = 'A';
+ char b = static_cast<char>(std::tolower(a));
+ 
+ // a = A
+ // b = a
  ```
 
 ### isalpha isdigit

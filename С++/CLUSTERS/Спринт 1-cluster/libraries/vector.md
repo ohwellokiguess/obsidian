@@ -2,10 +2,11 @@
 tags:
   - Спринт-1-cluster
   - subtheme
-parent: "[[CLUSTERS/Спринт 1-cluster|Спринт 1-cluster]]"
+parent: "[[CLUSTERS/Спринт 1-cluster/libraries|libraries]]"
 generation: 1
 ---
 
+## Создание
 ```C++
 #include <vector>
 
@@ -48,46 +49,6 @@ std::vector sharikov = {"Аб", "Абыр", "Абырвалг"}; // Не string!
 ```
 
 ```c
-//Add element to an end of the vector
-std::vector<T> vec{...};
-vec.push_back(elem);
-```
-
-```c
-//Delete last element of the vector
-vec.pop_back();
-```
-
-```c
-//Returns true if vector is empty
-vec.empty();
-```
-
-```c
-//Returns quantity of the elements in vector
-vec.size();
-```
-
-```c
-//Clears vector of elements
-vec.clear();
-```
-
-```c
-//Returns first element
-vec.back();
-
-//Last
-vec.front();
-```
-
-```c
-//Return element at index num.
-//If not exists , returns error (exeption).
-vec.at(num);
-```
-
-```c
 std::vector v1{1, 2, 3, 4};
 
 auto v2 = v1;
@@ -97,3 +58,52 @@ auto v2 = v1;
 auto v3 = {1, 2, 3, 4}; // Выведет тип std::initializer_list<int>.
 ```
 `std::initializer_list` — это примитивный контейнер, который чаще всего используется во вспомогательных целях (например, для инициализации переменных).
+
+## Методы
+### push_back
+```c
+//Add element to an end of the vector
+std::vector<T> vec{...};
+vec.push_back(elem);
+```
+
+### pop_back
+```c
+//Delete last element of the vector
+vec.pop_back();
+```
+
+### empty
+```c
+//Returns true if vector is empty
+vec.empty();
+```
+
+### size
+```c
+//Returns quantity of the elements in vector
+vec.size();
+```
+
+### clear
+```c
+//Clears vector of elements
+vec.clear();
+```
+
+### back front
+```c
+//Returns first element
+vec.back();
+
+//Last
+vec.front();
+```
+
+### at
+```c
+//Return element at index num.
+//If not exists , returns error (exeption).
+vec.at(num);
+```
+

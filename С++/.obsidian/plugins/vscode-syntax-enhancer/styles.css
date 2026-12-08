@@ -45,3 +45,18 @@ body.theme-dark .markdown-source-view.mod-cm6
     color: #579ed3 !important;
     -webkit-text-fill-color: #579ed3 !important;
 }
+
+.markdown-source-view.mod-cm6
+.cm-inline-code:not(.cm-formatting) {
+    color: #ce9178 !important;
+    background-color: #252526;
+}
+
+body.theme-dark {
+    --h1-color: #F0C674;
+    --h2-color: #A8D18D;
+    --h3-color: #81B9D9;
+    --h4-color: #E394A4;
+    --h5-color: #C5A3E8;
+    --h6-color: #EBA17B;
+}

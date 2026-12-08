@@ -4,7 +4,7 @@ tags:
 parent: "[[CLUSTERS/Спринт 1-cluster/libraries|libraries]]"
 generation: 1
 ---
-## abort
+### abort
 Экстренное завершение программы
 ```c
 #include <cstdlib>
@@ -17,6 +17,5 @@ int main() {
 		// Исполнение завершится здесь
 		std::abort();
 	}
-
 }
 ```
