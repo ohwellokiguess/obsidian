@@ -1,111 +1,31 @@
 .markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-0 {
-    color:#d0996a !important;
-    -webkit-text-fill-color:#d0996a !important;
+    color: #d0996a !important;
+    -webkit-text-fill-color: #d0996a !important;
 }
+
 .markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-1 {
-    color:#c586c0 !important;
-    -webkit-text-fill-color:#c586c0 !important;
-}
-.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-2 {
-    color:#579ed3 !important;
-    -webkit-text-fill-color:#579ed3 !important;
-}
-.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-delimiter {
-    color:#579ed3 !important;
-    -webkit-text-fill-color:#579ed3 !important;
-}
-.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-header {
-    color:#cd907a !important;
-    -webkit-text-fill-color:#cd907a !important;
+    color: #c586c0 !important;
+    -webkit-text-fill-color: #c586c0 !important;
 }
 
-body.theme-dark .markdown-source-view.mod-cm6
-.cm-editor .cm-content .cm-line .vse-header,
-body.theme-dark .markdown-source-view.mod-cm6
-.cm-editor .cm-content .cm-line .vse-header span {
-    color: #cd907a !important;
-    -webkit-text-fill-color: #cd907a !important;
-}
-
+.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-2,
+.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-delimiter,
 body.theme-dark .markdown-source-view.mod-cm6
 .cm-editor .cm-content .cm-line .vse-delimiter,
 body.theme-dark .markdown-source-view.mod-cm6
-.cm-editor .cm-content .cm-line .vse-delimiter span {
-    color: #579ed3 !important;
-    -webkit-text-fill-color: #579ed3 !important;
-}
-
-.markdown-source-view.mod-cm6 .cm-line .vse-scope {
-    color: #579ed3 !important;
-    -webkit-text-fill-color: #579ed3 !important;
-}
-
+.cm-editor .cm-content .cm-line .vse-delimiter span,
+.markdown-source-view.mod-cm6 .cm-line .vse-scope,
 .markdown-source-view.mod-cm6 .cm-line .vse-access,
 .markdown-source-view.mod-cm6 .cm-line .vse-access span {
     color: #579ed3 !important;
     -webkit-text-fill-color: #579ed3 !important;
 }
 
-.markdown-source-view.mod-cm6
-.cm-inline-code:not(.cm-formatting) {
-    color: #ce9178 !important;
-    background-color: #252526;
-}
-
-body.theme-dark {
-    --h1-color: #F0C674;
-    --h2-color: #A8D18D;
-    --h3-color: #81B9D9;
-    --h4-color: #E394A4;
-    --h5-color: #C5A3E8;
-    --h6-color: #EBA17B;
-}
-
-body.theme-dark {
-    --bold-color: #E5C07B;
-}
-
-body.theme-dark {
-    --blockquote-background-color: #302B23;
-    --blockquote-border-color: #F0C674;
-    --blockquote-border-thickness: 3px;
-    --blockquote-color: #D4D4D4;
-}
-/* Standalone source viewer */
-.vse-cpp-view { padding: 12px; }
-.vse-cpp-view pre { margin: 0; overflow-x: auto; }
-.vse-cpp-view pre code { white-space: pre; tab-size: 4; }
-
-.vse-cpp-view .vse-0 { color: #d0996a !important; -webkit-text-fill-color: #d0996a !important; }
-
-.vse-cpp-view .vse-1 { color: #c586c0 !important; -webkit-text-fill-color: #c586c0 !important; }
-
-.vse-cpp-view .vse-2 { color: #579ed3 !important; -webkit-text-fill-color: #579ed3 !important; }
-
-.vse-cpp-view .vse-delimiter { color: #579ed3 !important; -webkit-text-fill-color: #579ed3 !important; }
-
-.vse-cpp-view .vse-header { color: #cd907a !important; -webkit-text-fill-color: #cd907a !important; }
-
-.vse-cpp-view .vse-scope { color: #579ed3 !important; -webkit-text-fill-color: #579ed3 !important; }
-
-.vse-cpp-view .vse-access { color: #579ed3 !important; -webkit-text-fill-color: #579ed3 !important; }
-
-.markdown-rendered pre {
-    line-height: 1.5 !important;
-    overflow: auto !important;
-}
-
-.markdown-rendered pre code {
-    display: block !important;
-    font-size: 13px !important;
-    font-weight: 400 !important;
-    line-height: inherit !important;
-}
-
-.markdown-rendered pre code span {
-    display: inline !important;
-    height: auto !important;
-    line-height: inherit !important;
-    vertical-align: baseline !important;
-    overflow: visible !important;
+.markdown-source-view.mod-cm6 .cm-editor .cm-content .vse-header,
+body.theme-dark .markdown-source-view.mod-cm6
+.cm-editor .cm-content .cm-line .vse-header,
+body.theme-dark .markdown-source-view.mod-cm6
+.cm-editor .cm-content .cm-line .vse-header span {
+    color: #cd907a !important;
+    -webkit-text-fill-color: #cd907a !important;
 }

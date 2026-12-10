@@ -1,0 +1,9 @@
+{
+    "id": "cpp-file-viewer",
+    "name": "C++ File Viewer",
+    "version": "1.1.0",
+    "minAppVersion": "1.4.0",
+    "description": "Read-only C and C++ source file viewer.",
+    "author": "Custom",
+    "isDesktopOnly": false
+}

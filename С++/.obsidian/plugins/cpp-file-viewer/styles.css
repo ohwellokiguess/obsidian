@@ -1,0 +1,63 @@
+body .markdown-rendered.vse-cpp-view pre code .vse-0 {
+    color: #d0996a !important;
+    -webkit-text-fill-color: #d0996a !important;
+}
+
+body .markdown-rendered.vse-cpp-view pre code .vse-1 {
+    color: #c586c0 !important;
+    -webkit-text-fill-color: #c586c0 !important;
+}
+
+body .markdown-rendered.vse-cpp-view pre code .vse-2,
+body .markdown-rendered.vse-cpp-view pre code .vse-delimiter,
+body .markdown-rendered.vse-cpp-view pre code .vse-scope,
+body .markdown-rendered.vse-cpp-view pre code .vse-access {
+    color: #579ed3 !important;
+    -webkit-text-fill-color: #579ed3 !important;
+}
+
+body .markdown-rendered.vse-cpp-view pre code .vse-header {
+    color: #cd907a !important;
+    -webkit-text-fill-color: #cd907a !important;
+}
+
+.vse-cpp-view {
+    padding: 12px;
+}
+
+.vse-cpp-view pre {
+    margin: 0;
+    overflow-x: auto;
+}
+
+.vse-cpp-view pre code {
+    white-space: pre;
+    tab-size: 4;
+}
+
+/* Copy controls and text selection */
+.vse-cpp-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 6px 12px 0;
+}
+
+.vse-cpp-toolbar button {
+    background: transparent;
+    box-shadow: none;
+    color: var(--text-muted);
+}
+
+.vse-cpp-toolbar button:hover {
+    color: var(--text-normal);
+}
+
+.vse-cpp-view pre code,
+.vse-cpp-view pre code * {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+}
+
+.vse-cpp-view .copy-code-button {
+    display: none !important;
+}

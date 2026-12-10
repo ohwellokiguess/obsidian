@@ -1,4 +1,4 @@
-const {Plugin, TextFileView, MarkdownRenderer, Component, Notice} = require('obsidian');
+const {Plugin} = require('obsidian');
 const {ViewPlugin, Decoration} = require('@codemirror/view');
 const {RangeSetBuilder} = require('@codemirror/state');
 const marks = {};
@@ -92,87 +92,13 @@ function decorations(view){
   blocks(view.state.doc,(a,z,c)=>b.add(a,z,marks[c]));
   return b.finish();
 }
-const VIEW_TYPE = 'vse-cpp-view';
-
-// Apply the same custom marks to the rendered code without losing base colors.
-function enhanceRenderedCode(code, source) {
-    const ranges = [];
-    scan(source, (from, to, kind) => ranges.push({from, to, kind}));
-    const walker = document.createTreeWalker(code, NodeFilter.SHOW_TEXT);
-    const nodes = [];
-    let offset = 0;
-    while (walker.nextNode()) {
-        const node = walker.currentNode;
-        nodes.push({node, from: offset, to: offset + node.length});
-        offset += node.length;
+module.exports = class extends Plugin {
+    onload() {
+        this.registerEditorExtension(ViewPlugin.fromClass(class {
+            constructor(view) { this.decorations = decorations(view); }
+            update(update) {
+                if (update.docChanged) this.decorations = decorations(update.view);
+            }
+        }, {decorations: view => view.decorations}));
     }
-    let index = 0;
-    for (const {node, from, to} of nodes) {
-        while (index < ranges.length && ranges[index].to <= from) index++;
-        const fragment = document.createDocumentFragment();
-        let pos = from;
-        for (let j = index; j < ranges.length && ranges[j].from < to; j++) {
-            const r = ranges[j];
-            const a = Math.max(from, r.from);
-            const b = Math.min(to, r.to);
-            if (a > pos) fragment.append(node.data.slice(pos - from, a - from));
-            const span = document.createElement('span');
-            span.className = 'vse-' + r.kind;
-            span.textContent = node.data.slice(a - from, b - from);
-            fragment.append(span);
-            pos = b;
-        }
-        if (pos === from) continue;
-        fragment.append(node.data.slice(pos - from));
-        node.replaceWith(fragment);
-    }
-}
-
-class CppView extends TextFileView {
-    constructor(leaf) {
-        super(leaf);
-        this.source = '';
-        this.generation = 0;
-    }
-    getViewType() { return VIEW_TYPE; }
-    getDisplayText() { return this.file?.name || 'C++'; }
-    getIcon() { return 'file-code'; }
-    canAcceptExtension(ext) { return ['cpp', 'h', 'hpp', 'c', 'cc', 'cxx', 'hh', 'hxx'].includes(ext); }
-    getViewData() { return this.source; }
-    setViewData(data, clear) {
-        this.source = data;
-        this.renderCode().catch(error => new Notice('C++ viewer: ' + error.message));
-    }
-    clear() {
-        this.source = '';
-        this.generation++;
-        if (this.renderComponent) this.removeChild(this.renderComponent);
-        this.renderComponent = null;
-        this.contentEl.empty();
-    }
-    async onClose() { this.clear(); }
-    async renderCode() {
-        const generation = ++this.generation;
-        if (this.renderComponent) this.removeChild(this.renderComponent);
-        const component = this.addChild(new Component());
-        this.renderComponent = component;
-        const source = this.source.replace(/\r\n?/g, '\n');
-        const host = document.createElement('div');
-        host.className = 'vse-cpp-view markdown-rendered';
-        const longest = Math.max(2, ...Array.from(source.matchAll(/`+/g), m => m[0].length));
-        const fence = '`'.repeat(longest + 1);
-        await MarkdownRenderer.render(this.app, fence + 'cpp\n' + source + '\n' + fence, host, this.file?.path || '', component);
-        if (generation !== this.generation) return;
-        const code = host.querySelector('pre code');
-        if (code && code.textContent.startsWith(source)) enhanceRenderedCode(code, source);
-        this.contentEl.empty();
-        this.contentEl.append(host);
-    }
-}
-
-module.exports=class extends Plugin{onload(){
-  this.registerView(VIEW_TYPE, leaf => new CppView(leaf));
-  this.registerExtensions(['cpp', 'h', 'hpp', 'c', 'cc', 'cxx', 'hh', 'hxx'], VIEW_TYPE);
-  this.registerEditorExtension(ViewPlugin.fromClass(class{constructor(v){this.decorations=decorations(v);}
-  update(u){if(u.docChanged)this.decorations=decorations(u.view);}}, 
-  {decorations:v=>v.decorations}));}};
+};
