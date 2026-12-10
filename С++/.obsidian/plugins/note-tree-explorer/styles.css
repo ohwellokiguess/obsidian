@@ -1,0 +1,80 @@
+.nte {padding: 6px !important; overflow:auto;}
+.nte-toolbar {display:flex;gap:4px;margin-bottom:8px;}
+.nte-toolbar button,.nte-toggle {background:transparent;box-shadow:none;border:0;padding:3px;color:var(--text-muted);}
+.nte-row {display:flex;align-items:center;gap:5px;min-height:27px;cursor:pointer;border-radius:4px;color:var(--nav-item-color);}
+.nte-row:hover {background:var(--nav-item-background-hover);}
+.nte-row.is-active {background:var(--nav-item-background-active);color:var(--nav-item-color-active);}
+.nte-row.nte-drop {outline:1px solid var(--interactive-accent);}
+.nte-toggle {width:20px;flex:0 0 20px;display:flex;align-items:center;justify-content:center;}
+.nte-toggle:disabled {opacity:0;}
+.nte-icon {display:flex;color:var(--text-muted);}
+.nte-icon svg,.nte-toggle svg {width:14px;height:14px;}
+.nte-name {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--nav-item-size);}
+
+/* Compact tree and flat disclosure controls */
+.nte .nte-row {
+    min-height: 22px;
+    gap: 3px;
+    margin: 0;
+    padding-block: 0;
+    border-radius: 4px;
+}
+.nte .nte-row button.nte-toggle,
+.nte .nte-row button.nte-toggle:hover,
+.nte .nte-row button.nte-toggle:active,
+.nte .nte-row button.nte-toggle:disabled {
+    appearance: none;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0;
+    padding: 0 !important;
+    margin: 0;
+    width: 14px;
+    min-width: 14px;
+    height: 22px;
+    min-height: 0;
+    flex: 0 0 14px;
+    color: var(--text-muted);
+}
+.nte .nte-row button.nte-toggle:hover:not(:disabled) {
+    color: var(--text-normal);
+}
+.nte .nte-toggle svg { width: 12px; height: 12px; }
+.nte .nte-icon { color: var(--nav-item-color, var(--text-normal)); }
+.nte .nte-icon svg { width: 14px; height: 14px; }
+.nte .nte-name { line-height: 1.3; }
+
+/* Hierarchy colors */
+
+.nte-row[data-level="0"] {
+    --nte-level-color: #F0C674;
+}
+
+.nte-row[data-level="1"] {
+    --nte-level-color: #A8D18D;
+}
+
+.nte-row[data-level="2"] {
+    --nte-level-color: #81B9D9;
+}
+
+.nte-row[data-level="3"] {
+    --nte-level-color: #E394A4;
+}
+
+.nte-row[data-level="4"] {
+    --nte-level-color: #C5A3E8;
+}
+
+.nte-row[data-level="5"] {
+    --nte-level-color: #EBA17B;
+}
+
+/* Names, icons and arrows */
+
+.nte .nte-row .nte-name,
+.nte .nte-row .nte-icon,
+.nte .nte-row button.nte-toggle {
+    color: var(--nte-level-color);
+}

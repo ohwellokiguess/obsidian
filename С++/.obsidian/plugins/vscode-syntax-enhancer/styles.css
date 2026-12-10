@@ -60,3 +60,52 @@ body.theme-dark {
     --h5-color: #C5A3E8;
     --h6-color: #EBA17B;
 }
+
+body.theme-dark {
+    --bold-color: #E5C07B;
+}
+
+body.theme-dark {
+    --blockquote-background-color: #302B23;
+    --blockquote-border-color: #F0C674;
+    --blockquote-border-thickness: 3px;
+    --blockquote-color: #D4D4D4;
+}
+/* Standalone source viewer */
+.vse-cpp-view { padding: 12px; }
+.vse-cpp-view pre { margin: 0; overflow-x: auto; }
+.vse-cpp-view pre code { white-space: pre; tab-size: 4; }
+
+.vse-cpp-view .vse-0 { color: #d0996a !important; -webkit-text-fill-color: #d0996a !important; }
+
+.vse-cpp-view .vse-1 { color: #c586c0 !important; -webkit-text-fill-color: #c586c0 !important; }
+
+.vse-cpp-view .vse-2 { color: #579ed3 !important; -webkit-text-fill-color: #579ed3 !important; }
+
+.vse-cpp-view .vse-delimiter { color: #579ed3 !important; -webkit-text-fill-color: #579ed3 !important; }
+
+.vse-cpp-view .vse-header { color: #cd907a !important; -webkit-text-fill-color: #cd907a !important; }
+
+.vse-cpp-view .vse-scope { color: #579ed3 !important; -webkit-text-fill-color: #579ed3 !important; }
+
+.vse-cpp-view .vse-access { color: #579ed3 !important; -webkit-text-fill-color: #579ed3 !important; }
+
+.markdown-rendered pre {
+    line-height: 1.5 !important;
+    overflow: auto !important;
+}
+
+.markdown-rendered pre code {
+    display: block !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: inherit !important;
+}
+
+.markdown-rendered pre code span {
+    display: inline !important;
+    height: auto !important;
+    line-height: inherit !important;
+    vertical-align: baseline !important;
+    overflow: visible !important;
+}
