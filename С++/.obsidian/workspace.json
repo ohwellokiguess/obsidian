@@ -181,12 +181,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Streams/sstream.md",
+                "file": "C++/Libraries/cctype.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "sstream"
+              "title": "cctype"
             }
           }
         ],
@@ -357,6 +357,13 @@
   },
   "active": "a8f8944efb94645f",
   "lastOpenFiles": [
+    "C++/Qt",
+    "C++/Containers/vector.md",
+    "C++/OOP/Class.md",
+    "C++/C++.zip",
+    "C++/OOP/Struct.md",
+    "C++/Streams/sstream.md",
+    "C++/C++.rar",
     "C++/Praktikum/2/Классы продолжение/main.cpp",
     "C++/Praktikum/2/Классы продолжение/calculator_ui.h",
     "C++/Praktikum/2/Классы продолжение/calculator.h",
@@ -374,13 +381,7 @@
     "C++/reference.md",
     "C++/project files.md",
     "C++/Types/int.md",
-    "C++/Streams/sstream.md",
     "C++/Praktikum/Классы продолжение/calculator_ui.cpp",
-    "C++/Praktikum/Классы продолжение/main.cpp",
-    "C++/Praktikum/Классы продолжение/calculator.h",
-    "C++/Praktikum/Классы продолжение/calculator.cpp",
-    "C++/OOP/Class.md",
-    "C++/OOP/Struct.md",
     "CLUSTERS/Спринт 6-cluster/profiling/macros.md",
     "CLUSTERS/Спринт 6-cluster/profiling/speeding up.md",
     "CLUSTERS/Спринт 6-cluster.md",
@@ -392,7 +393,6 @@
     "CLUSTERS/Спринт 5-cluster.md",
     "CLUSTERS/Спринт 3-cluster/Перегрузка операций/pair.md",
     "CLUSTERS/Спринт 3-cluster/Перегрузка операций/iostream.md",
-    "CLUSTERS/Спринт 3-cluster/Перегрузка операций/+, -, ++, --.md",
     "Pasted image 20261130222811.png",
     "Pasted image 20260406185935.png",
     "Pasted image 20260223183657.png",
